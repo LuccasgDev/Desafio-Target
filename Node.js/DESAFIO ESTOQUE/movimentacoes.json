@@ -1,0 +1,25 @@
+{
+  "movimentacoes": [
+    {
+      "id": "mov-1",
+      "codigoProduto": 101,
+      "descricao": "Compra fornecedor",
+      "quantidade": 50,
+      "tipo": "entrada"
+    },
+    {
+      "id": "mov-2",
+      "codigoProduto": 102,
+      "descricao": "Venda cliente",
+      "quantidade": 20,
+      "tipo": "saida"
+    },
+    {
+      "id": "mov-3",
+      "codigoProduto": 105,
+      "descricao": "Amostra",
+      "quantidade": 5,
+      "tipo": "saida"
+    }
+  ]
+}

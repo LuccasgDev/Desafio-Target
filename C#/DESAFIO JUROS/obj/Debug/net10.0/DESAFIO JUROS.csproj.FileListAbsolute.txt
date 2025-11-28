@@ -1,0 +1,14 @@
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\obj\Debug\net10.0\DESAFIO JUROS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\obj\Debug\net10.0\DESAFIO JUROS.AssemblyInfoInputs.cache
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\obj\Debug\net10.0\DESAFIO JUROS.AssemblyInfo.cs
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\obj\Debug\net10.0\DESAFIO JUROS.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\bin\Debug\net10.0\DESAFIO JUROS.exe
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\bin\Debug\net10.0\DESAFIO JUROS.deps.json
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\bin\Debug\net10.0\DESAFIO JUROS.runtimeconfig.json
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\bin\Debug\net10.0\DESAFIO JUROS.dll
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\bin\Debug\net10.0\DESAFIO JUROS.pdb
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\obj\Debug\net10.0\DESAFIO JUROS.dll
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\obj\Debug\net10.0\refint\DESAFIO JUROS.dll
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\obj\Debug\net10.0\DESAFIO JUROS.pdb
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\obj\Debug\net10.0\DESAFIO JUROS.genruntimeconfig.cache
+C:\Users\Lucas\source\repos\Desafio-Target\C#\DESAFIO JUROS\obj\Debug\net10.0\ref\DESAFIO JUROS.dll
